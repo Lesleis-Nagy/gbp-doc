@@ -840,9 +840,32 @@ that wrote it. Git already gives every state of the code a name, the commit ID, 
 that you write that name into each result (:numref:`fig-code-to-results`).
 
 The command ``git describe --always --dirty --tags`` prints a short description of the current
-state: the nearest tag if there is one, and otherwise the short commit ID. In ``coolfit``,
-``run_fit.py`` calls it and writes the answer at the top of the results file, so that it travels
-with the file:
+state: the nearest tag if there is one, and otherwise the short commit ID. In ``coolfit``, we'll
+we can edit ``run_fit.py`` so that this is always written at the top of the results file. Edit 
+``scripts/run_fit.py`` and add
+
+.. code-block:: python
+
+   import subprocess
+   import sys
+
+   version = subprocess.run(
+       ["git", "describe", "--always", "--dirty", "--tags"],
+       capture_output=True,
+       text=True,
+       check=True,
+   ).stdout.strip()
+
+to the top of the file, then change the section where we write CSV header
+
+.. code-block:: python
+
+   with open("results/fit.csv", "w") as f:
+       f.write(f"# code_version: {version}\n")
+       f.write(f"# python: {sys.version.split()[0]}\n")
+       f.write(f"k_per_second\n{k}\n")
+
+After committing and running ``python scripts/run_fit.py``, ``results/fit.csv`` now looks like
 
 .. code-block:: text
 
