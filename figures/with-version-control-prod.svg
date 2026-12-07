@@ -1,0 +1,2231 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="my-svg"
+   width="1359"
+   class="flowchart"
+   viewBox="4 4 1359 1038.5"
+   role="graphics-document document"
+   aria-roledescription="flowchart-v2"
+   version="1.1"
+   sodipodi:docname="with-version-control.svg"
+   height="1038.5"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview104"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.0059091"
+     inkscape:cx="1173.5328"
+     inkscape:cy="744.79946"
+     inkscape:window-width="1720"
+     inkscape:window-height="1306"
+     inkscape:window-x="1035"
+     inkscape:window-y="304"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="my-svg-flowchart-fit-22" />
+  <style
+     id="style1">#my-svg{font-family:JetBrains Mono,monospace;font-size:16px;fill:#333;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#my-svg .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#my-svg .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#my-svg .error-icon{fill:hsl(220.5882352941, 100%, 98.3333333333%);}#my-svg .error-text{fill:rgb(8.5000000002, 5.7500000001, 0);stroke:rgb(8.5000000002, 5.7500000001, 0);}#my-svg .edge-thickness-normal{stroke-width:1px;}#my-svg .edge-thickness-thick{stroke-width:3.5px;}#my-svg .edge-pattern-solid{stroke-dasharray:0;}#my-svg .edge-thickness-invisible{stroke-width:0;fill:none;}#my-svg .edge-pattern-dashed{stroke-dasharray:3;}#my-svg .edge-pattern-dotted{stroke-dasharray:2;}#my-svg .marker{fill:#c4c4c4;stroke:#c4c4c4;}#my-svg .marker.cross{stroke:#c4c4c4;}#my-svg svg{font-family:JetBrains Mono,monospace;font-size:16px;}#my-svg p{margin:0;}#my-svg .label{font-family:JetBrains Mono,monospace;color:#333;}#my-svg .cluster-label text{fill:rgb(8.5000000002, 5.7500000001, 0);}#my-svg .cluster-label span{color:rgb(8.5000000002, 5.7500000001, 0);}#my-svg .cluster-label span p{background-color:transparent;}#my-svg .label text,#my-svg span{fill:#333;color:#333;}#my-svg .node rect,#my-svg .node circle,#my-svg .node ellipse,#my-svg .node polygon,#my-svg .node path{fill:#fff4dd;stroke:hsl(40.5882352941, 60%, 83.3333333333%);stroke-width:1px;}#my-svg .rough-node .label text,#my-svg .node .label text,#my-svg .image-shape .label,#my-svg .icon-shape .label{text-anchor:middle;}#my-svg .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#my-svg .rough-node .label,#my-svg .node .label,#my-svg .image-shape .label,#my-svg .icon-shape .label{text-align:center;}#my-svg .node.clickable{cursor:pointer;}#my-svg .root .anchor path{fill:#c4c4c4!important;stroke-width:0;stroke:#c4c4c4;}#my-svg .arrowheadPath{fill:#0b0b0b;}#my-svg .edgePaths .path{stroke:#c4c4c4;stroke-width:1px;}#my-svg .flowchart-link{stroke:#c4c4c4;fill:none;}#my-svg .edgeLabel{background-color:hsl(-79.4117647059, 100%, 93.3333333333%);text-align:center;}#my-svg .edgeLabel p{background-color:hsl(-79.4117647059, 100%, 93.3333333333%);}#my-svg .edgeLabel rect{opacity:0.5;background-color:hsl(-79.4117647059, 100%, 93.3333333333%);fill:hsl(-79.4117647059, 100%, 93.3333333333%);}#my-svg .labelBkg{background-color:rgba(243.9999999999, 220.9999999998, 255, 0.5);}#my-svg .cluster rect{fill:hsl(220.5882352941, 100%, 98.3333333333%);stroke:hsl(220.5882352941, 60%, 88.3333333333%);stroke-width:1px;}#my-svg .cluster text{fill:rgb(8.5000000002, 5.7500000001, 0);}#my-svg .cluster span{color:rgb(8.5000000002, 5.7500000001, 0);}#my-svg .node .collapsed-indicator{fill:hsl(220.5882352941, 60%, 88.3333333333%);stroke:none;opacity:0.6;}#my-svg .node .collapsed-separator{stroke:hsl(220.5882352941, 60%, 88.3333333333%);stroke-width:0.75px;}#my-svg div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:JetBrains Mono,monospace;font-size:12px;background:hsl(220.5882352941, 100%, 98.3333333333%);border:1px solid hsl(220.5882352941, 60%, 88.3333333333%);border-radius:2px;pointer-events:none;z-index:100;}#my-svg .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#333;}#my-svg rect.text{fill:none;stroke-width:0;}#my-svg .icon-shape,#my-svg .image-shape{background-color:hsl(-79.4117647059, 100%, 93.3333333333%);text-align:center;}#my-svg .icon-shape p,#my-svg .image-shape p{background-color:hsl(-79.4117647059, 100%, 93.3333333333%);padding:2px;}#my-svg .icon-shape .label rect,#my-svg .image-shape .label rect{opacity:0.5;background-color:hsl(-79.4117647059, 100%, 93.3333333333%);fill:hsl(-79.4117647059, 100%, 93.3333333333%);}#my-svg .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#my-svg .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#my-svg .node .neo-node{stroke:hsl(40.5882352941, 60%, 83.3333333333%);}#my-svg [data-look=&quot;neo&quot;].node rect,#my-svg [data-look=&quot;neo&quot;].cluster rect,#my-svg [data-look=&quot;neo&quot;].node polygon{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look=&quot;neo&quot;].swimlane.cluster rect{filter:none;}#my-svg [data-look=&quot;neo&quot;].node path{stroke:url(#my-svg-gradient);stroke-width:1px;}#my-svg [data-look=&quot;neo&quot;].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look=&quot;neo&quot;].node .neo-line path{stroke:hsl(40.5882352941, 60%, 83.3333333333%);filter:none;}#my-svg [data-look=&quot;neo&quot;].node circle{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look=&quot;neo&quot;].node circle .state-start{fill:#000000;}#my-svg [data-look=&quot;neo&quot;].icon-shape .icon{fill:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look=&quot;neo&quot;].icon-shape .icon-neo path{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif;}#my-svg .default rect{fill:rgb(245, 245, 245)!important;stroke:rgb(208, 208, 208)!important;color:rgb(153, 153, 153)!important;}#my-svg .default polygon{fill:rgb(245, 245, 245)!important;stroke:rgb(208, 208, 208)!important;color:rgb(153, 153, 153)!important;}#my-svg .default ellipse{fill:rgb(245, 245, 245)!important;stroke:rgb(208, 208, 208)!important;color:rgb(153, 153, 153)!important;}#my-svg .default circle{fill:rgb(245, 245, 245)!important;stroke:rgb(208, 208, 208)!important;color:rgb(153, 153, 153)!important;}#my-svg .default path{fill:rgb(245, 245, 245)!important;stroke:rgb(208, 208, 208)!important;color:rgb(153, 153, 153)!important;}#my-svg .default tspan{fill:rgb(153, 153, 153)!important;}#my-svg .focus rect{fill:rgb(232, 240, 254)!important;stroke:rgb(82, 117, 163)!important;stroke-width:2px!important;color:rgb(23, 43, 77)!important;}#my-svg .focus polygon{fill:rgb(232, 240, 254)!important;stroke:rgb(82, 117, 163)!important;stroke-width:2px!important;color:rgb(23, 43, 77)!important;}#my-svg .focus ellipse{fill:rgb(232, 240, 254)!important;stroke:rgb(82, 117, 163)!important;stroke-width:2px!important;color:rgb(23, 43, 77)!important;}#my-svg .focus circle{fill:rgb(232, 240, 254)!important;stroke:rgb(82, 117, 163)!important;stroke-width:2px!important;color:rgb(23, 43, 77)!important;}#my-svg .focus path{fill:rgb(232, 240, 254)!important;stroke:rgb(82, 117, 163)!important;stroke-width:2px!important;color:rgb(23, 43, 77)!important;}#my-svg .focus tspan{fill:rgb(23, 43, 77)!important;}#my-svg .activeFile rect{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .activeFile polygon{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .activeFile ellipse{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .activeFile circle{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .activeFile path{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .activeFile tspan{fill:rgb(23, 43, 77)!important;}#my-svg .historyNode rect{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .historyNode polygon{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .historyNode ellipse{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .historyNode circle{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .historyNode path{fill:rgb(255, 255, 255)!important;stroke:rgb(100, 116, 139)!important;color:rgb(23, 43, 77)!important;}#my-svg .historyNode tspan{fill:rgb(23, 43, 77)!important;}#my-svg .tagNode rect{fill:rgb(234, 247, 234)!important;stroke:rgb(90, 148, 90)!important;color:rgb(35, 112, 35)!important;}#my-svg .tagNode polygon{fill:rgb(234, 247, 234)!important;stroke:rgb(90, 148, 90)!important;color:rgb(35, 112, 35)!important;}#my-svg .tagNode ellipse{fill:rgb(234, 247, 234)!important;stroke:rgb(90, 148, 90)!important;color:rgb(35, 112, 35)!important;}#my-svg .tagNode circle{fill:rgb(234, 247, 234)!important;stroke:rgb(90, 148, 90)!important;color:rgb(35, 112, 35)!important;}#my-svg .tagNode path{fill:rgb(234, 247, 234)!important;stroke:rgb(90, 148, 90)!important;color:rgb(35, 112, 35)!important;}#my-svg .tagNode tspan{fill:rgb(35, 112, 35)!important;}</style>
+  <g
+     id="g102">
+    <marker
+       id="my-svg_flowchart-v2-pointEnd"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refX="5"
+       refY="5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:1;stroke-dasharray:1, 0"
+         id="path1" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-pointStart"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refX="4.5"
+       refY="5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto">
+      <path
+         d="m 0,5 10,5 V 0 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:1;stroke-dasharray:1, 0"
+         id="path2" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-pointEnd-margin"
+       class="marker flowchart-v2"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerUnits="userSpaceOnUse"
+       markerWidth="10.5"
+       markerHeight="14"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         id="path3" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-pointStart-margin"
+       class="marker flowchart-v2"
+       viewBox="0 0 11.5 14"
+       refX="1"
+       refY="7"
+       markerUnits="userSpaceOnUse"
+       markerWidth="11.5"
+       markerHeight="14"
+       orient="auto">
+      <polygon
+         points="0,7 11.5,14 11.5,0 "
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         id="polygon3" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-circleEnd"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refX="11"
+       refY="5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="11"
+       markerHeight="11"
+       orient="auto">
+      <circle
+         cx="5"
+         cy="5"
+         r="5"
+         class="arrowMarkerPath"
+         style="stroke-width:1;stroke-dasharray:1, 0"
+         id="circle3" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-circleStart"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refX="-1"
+       refY="5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="11"
+       markerHeight="11"
+       orient="auto">
+      <circle
+         cx="5"
+         cy="5"
+         r="5"
+         class="arrowMarkerPath"
+         style="stroke-width:1;stroke-dasharray:1, 0"
+         id="circle4" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-circleEnd-margin"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refY="5"
+       refX="12.25"
+       markerUnits="userSpaceOnUse"
+       markerWidth="14"
+       markerHeight="14"
+       orient="auto">
+      <circle
+         cx="5"
+         cy="5"
+         r="5"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         id="circle5" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-circleStart-margin"
+       class="marker flowchart-v2"
+       viewBox="0 0 10 10"
+       refX="-2"
+       refY="5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="14"
+       markerHeight="14"
+       orient="auto">
+      <circle
+         cx="5"
+         cy="5"
+         r="5"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         id="circle6" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-crossEnd"
+       class="marker cross flowchart-v2"
+       viewBox="0 0 11 11"
+       refX="12"
+       refY="5.1999998"
+       markerUnits="userSpaceOnUse"
+       markerWidth="11"
+       markerHeight="11"
+       orient="auto">
+      <path
+         d="m 1,1 9,9 m 0,-9 -9,9"
+         class="arrowMarkerPath"
+         style="stroke-width:2;stroke-dasharray:1, 0"
+         id="path6" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-crossStart"
+       class="marker cross flowchart-v2"
+       viewBox="0 0 11 11"
+       refX="-1"
+       refY="5.1999998"
+       markerUnits="userSpaceOnUse"
+       markerWidth="11"
+       markerHeight="11"
+       orient="auto">
+      <path
+         d="m 1,1 9,9 m 0,-9 -9,9"
+         class="arrowMarkerPath"
+         style="stroke-width:2;stroke-dasharray:1, 0"
+         id="path7" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-crossEnd-margin"
+       class="marker cross flowchart-v2"
+       viewBox="0 0 15 15"
+       refX="17.700001"
+       refY="7.5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="12"
+       markerHeight="12"
+       orient="auto">
+      <path
+         d="M 1,1 14,14 M 1,14 14,1"
+         class="arrowMarkerPath"
+         style="stroke-width:2.5"
+         id="path8" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-crossStart-margin"
+       class="marker cross flowchart-v2"
+       viewBox="0 0 15 15"
+       refX="-3.5"
+       refY="7.5"
+       markerUnits="userSpaceOnUse"
+       markerWidth="12"
+       markerHeight="12"
+       orient="auto">
+      <path
+         d="M 1,1 14,14 M 1,14 14,1"
+         class="arrowMarkerPath"
+         style="stroke-width:2.5;stroke-dasharray:1, 0"
+         id="path9" />
+    </marker>
+    <g
+       class="root"
+       id="g101">
+      <g
+         class="clusters"
+         id="g9" />
+      <g
+         class="edges edgePaths"
+         id="g10">
+        <path
+           d="m 264,491.42308 h 12.92893 q 7.07107,0 7.07107,-7.07107 V 41.571068 Q 284,34.5 291.07107,34.5 H 400"
+           id="my-svg-L_root_readme_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 583.595, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_readme_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo0OTEuNDIzMDc2OTIzMDc2OX0seyJ4IjoyODQsInkiOjQ5MS40MjMwNzY5MjMwNzY5fSx7IngiOjI4NCwieSI6MzQuNX0seyJ4Ijo0MDQsInkiOjM0LjV9XQ=="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,493.34615 h 32.92893 q 7.07107,0 7.07107,-7.07106 V 126.57107 Q 304,119.5 311.07107,119.5 H 400"
+           id="my-svg-L_root_license_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 500.518, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_license_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo0OTMuMzQ2MTUzODQ2MTUzODd9LHsieCI6MzA0LCJ5Ijo0OTMuMzQ2MTUzODQ2MTUzODd9LHsieCI6MzA0LCJ5IjoxMTkuNX0seyJ4Ijo0MDQsInkiOjExOS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,495.26923 h 52.92893 q 7.07107,0 7.07107,-7.07107 V 211.57107 Q 324,204.5 331.07107,204.5 H 400"
+           id="my-svg-L_root_citation_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 417.441, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_citation_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo0OTUuMjY5MjMwNzY5MjMwOH0seyJ4IjozMjQsInkiOjQ5NS4yNjkyMzA3NjkyMzA4fSx7IngiOjMyNCwieSI6MjA0LjV9LHsieCI6NDA0LCJ5IjoyMDQuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,497.19231 h 72.92893 q 7.07107,0 7.07107,-7.07107 V 296.57107 Q 344,289.5 351.07107,289.5 H 400"
+           id="my-svg-L_root_pyproject_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 334.364, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_pyproject_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo0OTcuMTkyMzA3NjkyMzA3N30seyJ4IjozNDQsInkiOjQ5Ny4xOTIzMDc2OTIzMDc3fSx7IngiOjM0NCwieSI6Mjg5LjV9LHsieCI6NDA0LCJ5IjoyODkuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,499.11538 h 92.92893 q 7.07107,0 7.07107,-7.07106 V 381.57107 Q 364,374.5 371.07107,374.5 H 400"
+           id="my-svg-L_root_gitignore_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 251.287, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_gitignore_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo0OTkuMTE1Mzg0NjE1Mzg0NjR9LHsieCI6MzY0LCJ5Ijo0OTkuMTE1Mzg0NjE1Mzg0NjR9LHsieCI6MzY0LCJ5IjozNzQuNX0seyJ4Ijo0MDQsInkiOjM3NC41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,501.03846 h 112.92893 q 7.07107,0 7.07107,-7.07107 V 466.57107 Q 384,459.5 391.07107,459.5 H 400"
+           id="my-svg-L_root_gitattributes_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 168.21, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_gitattributes_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MDEuMDM4NDYxNTM4NDYxNTV9LHsieCI6Mzg0LCJ5Ijo1MDEuMDM4NDYxNTM4NDYxNTV9LHsieCI6Mzg0LCJ5Ijo0NTkuNX0seyJ4Ijo0MDQsInkiOjQ1OS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,502.96154 h 112.92893 q 7.07107,0 7.07107,7.07107 v 27.39632 Q 384,544.5 391.07107,544.5 H 400"
+           id="my-svg-L_root_src_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="fill:none;stroke:#5275a3;stroke-width:2px;stroke-dasharray:0, 0, 168.21, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_src_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MDIuOTYxNTM4NDYxNTM4NDV9LHsieCI6Mzg0LCJ5Ijo1MDIuOTYxNTM4NDYxNTM4NDV9LHsieCI6Mzg0LCJ5Ijo1NDQuNX0seyJ4Ijo0MDQsInkiOjU0NC41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__5275a3)" />
+        <path
+           d="m 656,544.5 h 36"
+           id="my-svg-L_src_package_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="fill:none;stroke:#5275a3;stroke-width:2px;stroke-dasharray:0, 0, 32, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_src_package_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo1NDQuNX0seyJ4Ijo2OTYsInkiOjU0NC41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__5275a3)" />
+        <path
+           d="m 948,538.25 h 12.92893 Q 968,538.25 968,531.17893 V 466.57107 Q 968,459.5 975.07107,459.5 H 984"
+           id="my-svg-L_package_init_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="fill:none;stroke:#172b4d;stroke-width:1.5px;stroke-dasharray:0, 0, 105.422, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_package_init_0"
+           data-points="W3sieCI6OTQ4LCJ5Ijo1MzguMjV9LHsieCI6OTY4LCJ5Ijo1MzguMjV9LHsieCI6OTY4LCJ5Ijo0NTkuNX0seyJ4Ijo5ODgsInkiOjQ1OS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__172b4d)" />
+        <path
+           d="m 948,544.5 h 36"
+           id="my-svg-L_package_model_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="fill:none;stroke:#172b4d;stroke-width:1.5px;stroke-dasharray:0, 0, 32, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_package_model_0"
+           data-points="W3sieCI6OTQ4LCJ5Ijo1NDQuNX0seyJ4Ijo5ODgsInkiOjU0NC41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__172b4d)" />
+        <path
+           d="m 948,550.75 h 12.92893 Q 968,550.75 968,557.82107 v 64.60786 Q 968,629.5 975.07107,629.5 H 984"
+           id="my-svg-L_package_fit_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="fill:none;stroke:#172b4d;stroke-width:1.5px;stroke-dasharray:0, 0, 105.422, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_package_fit_0"
+           data-points="W3sieCI6OTQ4LCJ5Ijo1NTAuNzV9LHsieCI6OTY4LCJ5Ijo1NTAuNzV9LHsieCI6OTY4LCJ5Ijo2MjkuNX0seyJ4Ijo5ODgsInkiOjYyOS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__172b4d)" />
+        <path
+           d="m 264,504.88462 h 92.92893 q 7.07107,0 7.07107,7.07106 V 622.42893 Q 364,629.5 371.07107,629.5 H 400"
+           id="my-svg-L_root_tests_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 251.287, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_tests_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MDQuODg0NjE1Mzg0NjE1MzZ9LHsieCI6MzY0LCJ5Ijo1MDQuODg0NjE1Mzg0NjE1MzZ9LHsieCI6MzY0LCJ5Ijo2MjkuNX0seyJ4Ijo0MDQsInkiOjYyOS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 656,629.5 h 36"
+           id="my-svg-L_tests_test_model_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 32, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_tests_test_model_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo2MjkuNX0seyJ4Ijo2OTYsInkiOjYyOS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,506.80769 h 72.92893 q 7.07107,0 7.07107,7.07107 V 707.42893 Q 344,714.5 351.07107,714.5 H 400"
+           id="my-svg-L_root_scripts_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 334.364, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_scripts_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MDYuODA3NjkyMzA3NjkyM30seyJ4IjozNDQsInkiOjUwNi44MDc2OTIzMDc2OTIzfSx7IngiOjM0NCwieSI6NzE0LjV9LHsieCI6NDA0LCJ5Ijo3MTQuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 656,714.5 h 36"
+           id="my-svg-L_scripts_run_fit_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 32, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_scripts_run_fit_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo3MTQuNX0seyJ4Ijo2OTYsInkiOjcxNC41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,508.73077 h 52.92893 q 7.07107,0 7.07107,7.07107 V 792.42893 Q 324,799.5 331.07107,799.5 H 400"
+           id="my-svg-L_root_notebooks_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 417.441, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_notebooks_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MDguNzMwNzY5MjMwNzY5Mn0seyJ4IjozMjQsInkiOjUwOC43MzA3NjkyMzA3NjkyfSx7IngiOjMyNCwieSI6Nzk5LjV9LHsieCI6NDA0LCJ5Ijo3OTkuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 656,799.5 h 36"
+           id="my-svg-L_notebooks_explore_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 32, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_notebooks_explore_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo3OTkuNX0seyJ4Ijo2OTYsInkiOjc5OS41fV0="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,510.65385 h 32.92893 q 7.07107,0 7.07107,7.07106 V 919.92893 Q 304,927 311.07107,927 H 400"
+           id="my-svg-L_root_data_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 543.018, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_data_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MTAuNjUzODQ2MTUzODQ2MTN9LHsieCI6MzA0LCJ5Ijo1MTAuNjUzODQ2MTUzODQ2MTN9LHsieCI6MzA0LCJ5Ijo5Mjd9LHsieCI6NDA0LCJ5Ijo5Mjd9XQ=="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 656,922.83333 h 12.92893 q 7.07107,0 7.07107,-7.07106 v -24.1912 Q 676,884.5 683.07107,884.5 H 692"
+           id="my-svg-L_data_data_readme_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 65.0051, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_data_data_readme_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo5MjIuODMzMzMzMzMzMzMzNH0seyJ4Ijo2NzYsInkiOjkyMi44MzMzMzMzMzMzMzM0fSx7IngiOjY3NiwieSI6ODg0LjV9LHsieCI6Njk2LCJ5Ijo4ODQuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 656,931.16667 h 12.92893 q 7.07107,0 7.07107,7.07106 v 24.1912 Q 676,969.5 683.07107,969.5 H 692"
+           id="my-svg-L_data_sample_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 65.0051, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_data_sample_0"
+           data-points="W3sieCI6NjU2LCJ5Ijo5MzEuMTY2NjY2NjY2NjY2Nn0seyJ4Ijo2NzYsInkiOjkzMS4xNjY2NjY2NjY2NjY2fSx7IngiOjY3NiwieSI6OTY5LjV9LHsieCI6Njk2LCJ5Ijo5NjkuNX1d"
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+        <path
+           d="m 264,512.57692 h 12.92893 q 7.07107,0 7.07107,7.07107 V 1004.9289 Q 284,1012 291.07107,1012 H 400"
+           id="my-svg-L_root_results_0"
+           class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+           style="stroke-dasharray:0, 0, 626.095, 4;stroke-dashoffset:0"
+           data-edge="true"
+           data-et="edge"
+           data-id="L_root_results_0"
+           data-points="W3sieCI6MjY0LCJ5Ijo1MTIuNTc2OTIzMDc2OTIzMX0seyJ4IjoyODQsInkiOjUxMi41NzY5MjMwNzY5MjMxfSx7IngiOjI4NCwieSI6MTAxMn0seyJ4Ijo0MDQsInkiOjEwMTJ9XQ=="
+           data-look="neo"
+           marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)" />
+      </g>
+      <g
+         class="edgeLabels"
+         id="g11" />
+      <g
+         class="nodes"
+         id="g100">
+        <g
+           class="node default focus"
+           id="my-svg-flowchart-root-0"
+           data-look="neo"
+           transform="translate(138,502)">
+          <rect
+             class="basic label-container"
+             style="fill:#e8f0fe !important;stroke:#5275a3 !important;stroke-width:2px !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect11" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g15">
+            <rect
+               id="rect12"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient113)" />
+            <g
+               id="g14">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect13"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text14"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan14"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan13">coolfit/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-readme-2"
+           data-look="neo"
+           transform="translate(530,34.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect15" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g19">
+            <rect
+               id="rect16"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient114)" />
+            <g
+               id="g18">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect17"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text18"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan18"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan17">README.md</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-license-4"
+           data-look="neo"
+           transform="translate(530,119.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect19" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g23">
+            <rect
+               id="rect20"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient115)" />
+            <g
+               id="g22">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect21"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text22"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan22"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan21">LICENSE</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-citation-6"
+           data-look="neo"
+           transform="translate(530,204.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect23" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g27">
+            <rect
+               id="rect24"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient116)" />
+            <g
+               id="g26">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect25"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text26"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan26"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan25">CITATION.cff</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-pyproject-8"
+           data-look="neo"
+           transform="translate(530,289.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect27" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g31">
+            <rect
+               id="rect28"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient117)" />
+            <g
+               id="g30">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect29"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text30"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan30"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan29">pyproject.toml</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-gitignore-10"
+           data-look="neo"
+           transform="translate(530,374.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect31" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g35">
+            <rect
+               id="rect32"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient118)" />
+            <g
+               id="g34">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect33"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text34"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan34"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan33">.gitignore</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-gitattributes-12"
+           data-look="neo"
+           transform="translate(530,459.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect35" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g39">
+            <rect
+               id="rect36"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient119)" />
+            <g
+               id="g38">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect37"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text38"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan38"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan37">.gitattributes</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default focus"
+           id="my-svg-flowchart-src-14"
+           data-look="neo"
+           transform="translate(530,544.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#e8f0fe !important;stroke:#5275a3 !important;stroke-width:2px !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect39" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g43">
+            <rect
+               id="rect40"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient120)" />
+            <g
+               id="g42">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect41"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text42"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan42"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan41">src/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default focus"
+           id="my-svg-flowchart-package-16"
+           data-look="neo"
+           transform="translate(822,544.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#e8f0fe !important;stroke:#5275a3 !important;stroke-width:2px !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect43" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g47">
+            <rect
+               id="rect44"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient121)" />
+            <g
+               id="g46">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect45"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text46"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan46"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan45">coolfit/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default activeFile"
+           id="my-svg-flowchart-init-18"
+           data-look="neo"
+           transform="translate(1114,459.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#ffffff !important;stroke:#64748b !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect47" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g51">
+            <rect
+               id="rect48"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient122)" />
+            <g
+               id="g50">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect49"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text50"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan50"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan49">__init__.py</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default activeFile"
+           id="my-svg-flowchart-model-20"
+           data-look="neo"
+           transform="translate(1114,544.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#ffffff !important;stroke:#64748b !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect51" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g55">
+            <rect
+               id="rect52"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient123)" />
+            <g
+               id="g54">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect53"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text54"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan54"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan53">model.py</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default activeFile"
+           id="my-svg-flowchart-fit-22"
+           data-look="neo"
+           transform="translate(1114,629.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#ffffff !important;stroke:#64748b !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect55" />
+          <rect
+             style="opacity:1;fill-opacity:1;stroke:#000000;stroke-width:0.965763;stroke-dasharray:none;stroke-opacity:1"
+             id="rect109"
+             width="329.51877"
+             height="276.6055"
+             x="-81.013107"
+             y="13.827282" />
+          <path
+             d="m 57.255959,267.29486 h -12.92893 q -7.07107,0 -7.07107,-4.48799 V 221.7404 q 0,-4.48799 -7.07107,-4.48799 h -8.92893"
+             id="my-svg-L_package_fit_0-4"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             style="stroke:#172b4d;stroke-width:1.19502px;stroke-dasharray:0, 0, 83.9875, 3.18672;stroke-dashoffset:0;marker-end:url(#my-svg_flowchart-v2-pointEnd-margin__172b4d-3)"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_package_fit_0"
+             data-points="W3sieCI6OTQ4LCJ5Ijo1NTAuNzV9LHsieCI6OTY4LCJ5Ijo1NTAuNzV9LHsieCI6OTY4LCJ5Ijo2MjkuNX0seyJ4Ijo5ODgsInkiOjYyOS41fV0="
+             data-look="neo"
+             marker-end="url(#my-svg_flowchart-v2-pointEnd-margin__172b4d-3)" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-5"
+             width="76.675896"
+             height="29.973146"
+             x="-55.419933"
+             y="84.258881" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-5-6"
+             width="76.675888"
+             height="29.973146"
+             x="-55.41993"
+             y="113.76236" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-5-6-8"
+             width="76.67588"
+             height="29.973146"
+             x="-55.419922"
+             y="143.26584" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect-history-row5-id"
+             width="76.67588"
+             height="29.973146"
+             x="-55.419922"
+             y="172.76932" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect-history-row5-message"
+             width="194.88675"
+             height="29.55867"
+             x="45.322147"
+             y="173.03175" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect-history-row6-id"
+             width="76.67588"
+             height="29.973146"
+             x="-55.419922"
+             y="202.2728" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect-history-row6-message"
+             width="194.88675"
+             height="29.55867"
+             x="45.322147"
+             y="202.59042" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-5-6-2"
+             width="76.37738"
+             height="29.845798"
+             x="-55.356251"
+             y="54.819073" />
+          <g
+             class="label"
+             style="color:#172b4d !important"
+             transform="translate(0,-10.5)"
+             id="g59">
+            <rect
+               id="rect56"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient124)" />
+            <g
+               id="g58">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect57"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#172b4d !important"
+                 id="text58"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan58"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan57">fit.py</tspan></tspan></text>
+            </g>
+          </g>
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-9"
+             width="194.88675"
+             height="29.55867"
+             x="45.322147"
+             y="143.47308" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-9-4"
+             width="194.88675"
+             height="29.55867"
+             x="45.322151"
+             y="113.91441" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-9-4-1"
+             width="194.88675"
+             height="29.55867"
+             x="45.322151"
+             y="84.355743" />
+          <rect
+             style="stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134-9-4-3"
+             width="194.88675"
+             height="29.55867"
+             x="45.322147"
+             y="54.797073" />
+          <g
+             class="label"
+             style="color:#172b4d;font-family:'JetBrains Mono', monospace;text-align:center"
+             transform="translate(-68.393673,44.597232)"
+             id="g59-8">
+            <rect
+               id="rect56-8"
+               style="stroke:url(#linearGradient105);stroke-width:1px"
+               width="0"
+               height="0"
+               x="0"
+               y="0" />
+            <g
+               id="g58-2">
+              <rect
+                 class="background"
+                 style="stroke:none;stroke-width:1px"
+                 id="rect57-4"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+            </g>
+          </g>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:308.568;opacity:1;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-100.45541"
+             y="45.093594"
+             id="text105"
+             transform="translate(26.947662,-11.39264)"><tspan
+               x="-100.45541"
+               y="45.093594"
+               id="tspan8"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan7">project history:
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan10"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan9">
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan12"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan11">
+</tspan></tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:308.568;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-100.45541"
+             y="45.093594"
+             id="text105-1-5-7"
+             transform="translate(-4.0919349,42.093583)"><tspan
+               x="-100.45541"
+               y="45.093594"
+               id="tspan16"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan15">
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan20"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan19">
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan24"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan23">
+</tspan></tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:274.022;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-100.45541"
+             y="45.093594"
+             id="text105-1"
+             transform="translate(53.753326,29.13637)"><tspan
+               x="-100.45541"
+               y="45.093594"
+               id="tspan28"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan27">aaed4bd   Add cooling model…
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan32"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan31">
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan36"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan35">
+</tspan></tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;white-space:pre;inline-size:308.568;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-100.45541"
+             y="45.093594"
+             id="text105-1-5"
+             transform="translate(52.153309,60.247855)"><tspan
+               x="-100.45541"
+               y="45.093594"
+               id="tspan40"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan39">ee99785   Fix unit conversion…
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan44"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan43">
+</tspan></tspan><tspan
+               x="-100.45541"
+               y="45.093593"
+               id="tspan48"><tspan
+                 style="fill:#172b4d !important"
+                 id="tspan47">
+</tspan></tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(-1110,-625.5)"
+             id="text108"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect108);opacity:1;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953" />
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-47.555161"
+             y="133.6037"
+             id="text107"><tspan
+               sodipodi:role="line"
+               id="tspan107"
+               x="-47.555161"
+               y="133.6037">02a1eb4   Ignore results…</tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-47.677731"
+             y="162.7404"
+             id="text107-3"><tspan
+               sodipodi:role="line"
+               id="tspan107-2"
+               x="-47.677731"
+               y="162.7404">73c9fa1   Use weighted least…</tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-47.677731"
+             y="192.2404"
+             id="text-history-row5"><tspan
+               sodipodi:role="line"
+               id="tspan-history-row5"
+               x="-47.677731"
+               y="192.2404">040ab27   Merge branch…</tspan></text>
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="-47.677731"
+             y="221.7404"
+             id="text-history-row6"><tspan
+               sodipodi:role="line"
+               id="tspan-history-row6"
+               x="-47.677731"
+               y="221.7404">058e9b9   Record code vers…</tspan></text>
+          <rect
+             style="opacity:1;stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1"
+             id="rect134"
+             width="151.30765"
+             height="29.691046"
+             x="45.322147"
+             y="252.09175" />
+          <text
+             xml:space="preserve"
+             style="font-size:16px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#1a1a1a;stroke-width:3.77953;stroke-dasharray:15.1182, 3.77953"
+             x="58.607944"
+             y="270.75325"
+             id="text107-3-1"><tspan
+               sodipodi:role="line"
+               id="tspan107-2-6"
+               x="58.607944"
+               y="270.75325">tag: v1.0.0</tspan></text>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-tests-24"
+           data-look="neo"
+           transform="translate(530,629.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect59" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g63">
+            <rect
+               id="rect60"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient125)" />
+            <g
+               id="g62">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect61"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text62"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan62"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan61">tests/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-test_model-26"
+           data-look="neo"
+           transform="translate(822,629.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect63" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g67">
+            <rect
+               id="rect64"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient126)" />
+            <g
+               id="g66">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect65"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text66"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan66"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan65">test_model.py</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-scripts-28"
+           data-look="neo"
+           transform="translate(530,714.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect67" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g71">
+            <rect
+               id="rect68"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient127)" />
+            <g
+               id="g70">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect69"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text70"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan70"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan69">scripts/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-run_fit-30"
+           data-look="neo"
+           transform="translate(822,714.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect71" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g75">
+            <rect
+               id="rect72"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient128)" />
+            <g
+               id="g74">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect73"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text74"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan74"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan73">run_fit.py</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-notebooks-32"
+           data-look="neo"
+           transform="translate(530,799.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect75" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g79">
+            <rect
+               id="rect76"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient129)" />
+            <g
+               id="g78">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect77"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text78"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan78"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan77">notebooks/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-explore-34"
+           data-look="neo"
+           transform="translate(822,799.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect79" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g83">
+            <rect
+               id="rect80"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient130)" />
+            <g
+               id="g82">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect81"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text82"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan82"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan81">explore.ipynb</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-data-36"
+           data-look="neo"
+           transform="translate(530,927)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect83" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g87">
+            <rect
+               id="rect84"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient131)" />
+            <g
+               id="g86">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect85"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text86"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan86"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan85">data/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-data_readme-38"
+           data-look="neo"
+           transform="translate(822,884.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect87" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g91">
+            <rect
+               id="rect88"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient132)" />
+            <g
+               id="g90">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect89"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text90"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan90"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan89">README.md</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-sample-40"
+           data-look="neo"
+           transform="translate(822,969.5)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect91" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g95">
+            <rect
+               id="rect92"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient133)" />
+            <g
+               id="g94">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect93"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text94"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan94"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan93">sample.csv</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+        <g
+           class="node default"
+           id="my-svg-flowchart-results-42"
+           data-look="neo"
+           transform="translate(530,1012)">
+          <rect
+             class="basic label-container"
+             style="fill:#f5f5f5 !important;stroke:#d0d0d0 !important"
+             x="-126"
+             y="-22.5"
+             width="252"
+             height="45"
+             id="rect95" />
+          <g
+             class="label"
+             style="color:#999999 !important"
+             transform="translate(0,-10.5)"
+             id="g99">
+            <rect
+               id="rect96"
+               width="0"
+               height="0"
+               x="0"
+               y="0"
+               style="stroke:url(#linearGradient134)" />
+            <g
+               id="g98">
+              <rect
+                 class="background"
+                 style="stroke:none"
+                 id="rect97"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <text
+                 y="-10.1"
+                 style="fill:#999999 !important"
+                 id="text98"><tspan
+                   class="text-outer-tspan row"
+                   x="0"
+                   y="-0.1em"
+                   dy="1.1em"
+                   id="tspan98"><tspan
+                     font-style="normal"
+                     class="text-inner-tspan"
+                     font-weight="normal"
+                     id="tspan97">results/</tspan></tspan></text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <marker
+       id="my-svg_flowchart-v2-pointEnd-margin__5275a3"
+       class="marker flowchart-v2"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerUnits="userSpaceOnUse"
+       markerWidth="10.5"
+       markerHeight="14"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         stroke="#5275a3"
+         fill="#5275a3"
+         id="path101" />
+    </marker>
+    <marker
+       id="my-svg_flowchart-v2-pointEnd-margin__172b4d"
+       class="marker flowchart-v2"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerUnits="userSpaceOnUse"
+       markerWidth="10.5"
+       markerHeight="14"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         stroke="#172b4d"
+         fill="#172b4d"
+         id="path102" />
+    </marker>
+  </g>
+  <defs
+     id="defs102">
+    <rect
+       x="969.40765"
+       y="652.49951"
+       width="311.62051"
+       height="107.86864"
+       id="rect108" />
+    <filter
+       id="my-svg-drop-shadow"
+       height="1.3"
+       width="1.3">
+      <feDropShadow
+         dx="4"
+         dy="4"
+         stdDeviation="0"
+         flood-opacity="0.06"
+         flood-color="#000000" />
+    </filter>
+    <linearGradient
+       id="linearGradient104"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0%"
+         stop-color="hsl(40.5882352941, 60%, 83.3333333333%)"
+         stop-opacity="1"
+         id="stop103-0" />
+      <stop
+         offset="100%"
+         stop-color="hsl(-79.4117647059, 60%, 83.3333333333%)"
+         stop-opacity="1"
+         id="stop104-9" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient105"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient113"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient114"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient115"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient116"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient117"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient118"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient119"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient120"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient121"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient122"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient123"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient124"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient125"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient126"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient127"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient128"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient129"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient130"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient131"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient132"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient133"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#my-svg-gradient"
+       id="linearGradient134"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0" />
+    <marker
+       id="my-svg_flowchart-v2-pointEnd-margin__172b4d-3"
+       class="marker flowchart-v2"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerUnits="userSpaceOnUse"
+       markerWidth="10.5"
+       markerHeight="14"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         class="arrowMarkerPath"
+         style="stroke-width:0;stroke-dasharray:1, 0"
+         stroke="#172b4d"
+         fill="#172b4d"
+         id="path102-8" />
+    </marker>
+  </defs>
+  <defs
+     id="defs103">
+    <filter
+       id="my-svg-drop-shadow-small"
+       height="1.5"
+       width="1.5">
+      <feDropShadow
+         dx="2"
+         dy="2"
+         stdDeviation="0"
+         flood-opacity="0.06"
+         flood-color="#000000" />
+    </filter>
+  </defs>
+  <linearGradient
+     id="my-svg-gradient"
+     gradientUnits="objectBoundingBox"
+     x1="0"
+     y1="0"
+     x2="1"
+     y2="0">
+    <stop
+       offset="0%"
+       stop-color="hsl(40.5882352941, 60%, 83.3333333333%)"
+       stop-opacity="1"
+       id="stop103" />
+    <stop
+       offset="100%"
+       stop-color="hsl(-79.4117647059, 60%, 83.3333333333%)"
+       stop-opacity="1"
+       id="stop104" />
+  </linearGradient>
+</svg>

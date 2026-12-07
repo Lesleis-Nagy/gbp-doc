@@ -1,0 +1,24 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 220
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart RL
+    C["02a1eb4<br/>Ignore results, caches<br/>and the virtual environment"] --> B["ee99785<br/>Fix unit conversion<br/>in fit script"]
+    B --> A["aaed4bd<br/>Add cooling model,<br/>fit and tests"]
+
+    H["main"] --> C
+
+    classDef commit fill:#ffffff,stroke:#172b4d,stroke-width:1.5px,color:#172b4d;
+    classDef pointer fill:none,stroke:none,color:#172b4d;
+
+    class A,B,C commit;
+    class H pointer;
+
+    linkStyle default stroke:#172b4d,stroke-width:1.5px;

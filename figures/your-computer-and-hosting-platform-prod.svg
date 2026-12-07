@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="797"
+   height="182"
+   viewBox="4 4 797 182.21667"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="your-computer-and-hosting-platform-prod.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.9579674"
+     inkscape:cx="304.65268"
+     inkscape:cy="139.68568"
+     inkscape:window-width="3200"
+     inkscape:window-height="1711"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10" />
+  <defs
+     id="defs1">
+    <marker
+       id="arrowhead"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerWidth="10.5"
+       markerHeight="14"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         fill="#172b4d"
+         id="path1" />
+    </marker>
+  </defs>
+  <!-- YOUR COMPUTER -->
+  <g
+     id="your-computer"
+     transform="translate(0,9.0092258)">
+    <rect
+       x="12"
+       y="22.469999"
+       width="252.83"
+       height="97.800003"
+       fill="#ffffff"
+       stroke="#172b4d"
+       stroke-width="1.5"
+       id="rect1" />
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3"
+       y="-10.011905"><tspan
+         x="138.41"
+         y="40.458099"
+         id="tspan1">YOUR COMPUTER</tspan></text>
+  </g>
+  <!-- HOSTING PLATFORM -->
+  <g
+     id="hosting-platform"
+     transform="translate(0,9.0092258)">
+    <rect
+       x="540.85999"
+       y="13.3"
+       width="252"
+       height="115.4"
+       fill="#ffffff"
+       stroke="#172b4d"
+       stroke-width="1.5"
+       id="rect3" />
+  </g>
+  <!-- git push: computer to hosting platform -->
+  <path
+     id="push-arrow"
+     d="m 264.83,60.929226 h 12.93 q 7.07,0 7.07,-7.07 v -12.78 q 0,-7.07 7.07,-7.07 h 221.89 q 7.07,0 7.07,7.07 v 8.01 q 0,7.07 7.07,7.07 h 8.93"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <!-- git pull / git fetch: hosting platform to computer -->
+  <path
+     id="pull-fetch-arrow"
+     d="M 540.86,80.009226 H 285.02 c -0.12667,0 3.78985,0 -0.19799,0.0022 -3.98784,0.0022 -0.10054,0.0062 -0.22721,0.0062 h -15.81"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)"
+     sodipodi:nodetypes="cszsc" />
+  <!-- git clone: hosting platform to computer -->
+  <path
+     id="clone-arrow"
+     d="m 540.86,103.85922 h -12.93 q -7.07,0 -7.07,7.07 v 26.01 q 0,7.07 -7.07,7.07 H 291.9 q -7.07,0 -7.07,-7.07 v -30.03 q 0,-7.069999 -7.07,-7.069999 h -8.93"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <!-- Label backgrounds mask the connector lines -->
+  <!-- Command labels -->
+  <text
+     id="push-label"
+     x="400.96515"
+     y="26.374489"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3492px">$ git push</text>
+  <text
+     id="pull-fetch-label"
+     x="404.94254"
+     y="72.343536"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3492px">$ git pull / $ git fetch</text>
+  <text
+     id="clone-label"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     y="14.349236"
+     style="font-size:13.3492px"
+     x="2.0917754"><tspan
+       x="404.93176"
+       y="136.34924"
+       id="tspan8"
+       style="font-size:13.3492px">$ git clone &lt;url&gt;</tspan></text>
+  <g
+     id="g11"
+     transform="translate(-19.548702,-149.44075)">
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3-8"
+       x="-52.036533"
+       y="192.70918"><tspan
+         x="86.373436"
+         y="243.17918"
+         id="tspan1-2">coolfit/</tspan></text>
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3-7"
+       x="63.895912"
+       y="191.74651"><tspan
+         x="202.30595"
+         y="242.21651"
+         id="tspan1-1"
+         style="fill:#44aa00">(working tree)</tspan></text>
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3-1"
+       x="63.895947"
+       y="221.42717"><tspan
+         x="202.30595"
+         y="271.89719"
+         id="tspan1-4"
+         style="fill:#44aa00">(full history)</tspan></text>
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3-16"
+       x="-37.636555"
+       y="220.89299"><tspan
+         x="100.77345"
+         y="271.36298"
+         id="tspan1-8">.git/</tspan></text>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:13.3492px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#19b446;stroke-width:8.01078"
+     x="883.54474"
+     y="307.22565"
+     id="text11"><tspan
+       sodipodi:role="line"
+       id="tspan11"
+       style="stroke-width:8.01078"
+       x="883.54474"
+       y="307.22565" /></text>
+  <text
+     xml:space="preserve"
+     style="font-size:13.3492px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#44aa00;stroke-width:8.01078"
+     x="491.24997"
+     y="166.88873"
+     id="text12"><tspan
+       sodipodi:role="line"
+       id="tspan12"
+       style="stroke-width:8.01078"
+       x="491.24997"
+       y="166.88873" /></text>
+  <text
+     id="clone-label-8"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     y="51.358131"
+     x="0.66311175"
+     style="font-size:13.3492px;white-space:pre;inline-size:541.366;display:inline"
+     transform="translate(402.94712,108.61915)"
+     xml:space="preserve"><tspan
+       x="0.66311175"
+       y="51.358131"
+       id="tspan4"><tspan
+         style="fill:#5aa02c"
+         id="tspan2">(first copy onto a</tspan><tspan
+         style="fill:#5aa02c"
+         id="tspan3">
+</tspan></tspan><tspan
+       x="0.66311175"
+       y="68.044633"
+       id="tspan6"><tspan
+         style="fill:#5aa02c"
+         id="tspan5">new machine)</tspan></tspan></text>
+  <text
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d"
+     id="text7-9"
+     x="-7.6293945e-06"
+     y="83.650803"><tspan
+       x="666.85999"
+       y="124.95081"
+       id="tspan4-5"
+       style="fill:#44aa00">(full history)</tspan></text>
+  <text
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d"
+     id="text7-3"
+     x="5.1498413e-05"
+     y="19.970257"><tspan
+       x="666.85999"
+       y="61.270271"
+       id="tspan4-4"
+       style="fill:#5aa02c">(GitHub, GitLab, ...)</tspan></text>
+  <text
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d"
+     id="text7-4"
+     x="0.24795914"
+     y="63.326088"><tspan
+       x="667.10797"
+       y="104.6261"
+       id="tspan4-2">remote &quot;origin&quot;</tspan></text>
+  <text
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d"
+     id="text7-98"
+     x="-0.16795444"
+     y="0.10873312"><tspan
+       x="666.69196"
+       y="41.408741"
+       id="tspan4-6">HOSTING PLATFORM</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:13.3492px;line-height:0;font-family:'FiraMono Nerd Font';-inkscape-font-specification:'FiraMono Nerd Font';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#5aa02c;stroke-width:8.01078"
+     x="829.85382"
+     y="384.43823"
+     id="text16"><tspan
+       sodipodi:role="line"
+       id="tspan16"
+       style="stroke-width:8.01078"
+       x="829.85382"
+       y="384.43823"></tspan></text>
+</svg>

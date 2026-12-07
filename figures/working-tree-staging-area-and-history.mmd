@@ -1,0 +1,26 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 220
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart LR
+    W["WORKING TREE<br/><br/>files you<br/>edit"]
+    S["STAGING AREA<br/>(index)<br/><br/>changes for<br/>next commit"]
+    H["HISTORY<br/><br/>saved<br/>snapshots"]
+
+    W -->|"git add"| S
+    S -->|"git commit"| H
+    S -->|"git restore &lt;file&gt;"| W
+    H -->|"git restore --staged &lt;file&gt;"| S
+    H -->|"git restore --source=HEAD &lt;file&gt;"| W
+
+    classDef area fill:#ffffff,stroke:#172b4d,stroke-width:1.5px,color:#172b4d;
+    class W,S,H area;
+
+    linkStyle default stroke:#172b4d,stroke-width:1.5px;

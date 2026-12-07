@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  The same work integrated by merge, rebase and squash.
+  Source: merge-rebase-squash.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: four panels in a 2 x 2 grid, each 420 x 170. Commits are 50 px apart; the feature
+  line is 50 px above main. A ringed dot is a merge commit.
+  Colours: main #cb5dff, feature #ffcb5d.
+-->
+<svg
+   width="840"
+   height="340"
+   viewBox="0 0 840 340"
+   version="1.1"
+   id="merge-rebase-squash"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Panel titles"
+     id="layer-titles"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     font-weight="bold"
+     fill="#172b4d">
+    <text x="16" y="26" id="title-before">Before</text>
+    <text x="436" y="26" id="title-merge">Merge commit</text>
+    <text x="16" y="196" id="title-rebase">Rebase, then fast-forward</text>
+    <text x="436" y="196" id="title-squash">Squash merge</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Panel notes"
+     id="layer-notes"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="13.3333px"
+     fill="#5e6c84">
+    <text x="16" y="326" id="note-rebase">x' and y' are new commits (new IDs)</text>
+    <text x="436" y="326" id="note-squash">S = x + y combined into one commit</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Branch names"
+     id="layer-branch-names"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="13.3333px"
+     fill="#172b4d">
+    <text x="16" y="70" id="name-before-feature">feature</text>
+    <text x="16" y="120" id="name-before-main">main</text>
+    <text x="436" y="70" id="name-merge-feature">feature</text>
+    <text x="436" y="120" id="name-merge-main">main</text>
+    <text x="16" y="290" id="name-rebase-main">main</text>
+    <text x="436" y="290" id="name-squash-main">main</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Branch lines"
+     id="layer-lines"
+     fill="none"
+     stroke-width="6"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <!-- Before -->
+    <path d="M 170,116 L 195,66 H 270" stroke="#ffcb5d" id="line-before-feature" />
+    <path d="M 120,116 H 270" stroke="#cb5dff" id="line-before-main" />
+    <!-- Merge commit -->
+    <path d="M 590,116 L 615,66 H 690 L 740,116" stroke="#ffcb5d" id="line-merge-feature" />
+    <path d="M 540,116 H 740" stroke="#cb5dff" id="line-merge-main" />
+    <!-- Rebase, then fast-forward -->
+    <path d="M 120,286 H 370" stroke="#cb5dff" id="line-rebase-main" />
+    <!-- Squash merge -->
+    <path d="M 540,286 H 740" stroke="#cb5dff" id="line-squash-main" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit dots"
+     id="layer-commits">
+    <!-- Before -->
+    <g fill="#cb5dff" id="dots-before-main">
+      <circle cx="120" cy="116" r="8" id="dot-before-a" />
+      <circle cx="170" cy="116" r="8" id="dot-before-b" />
+      <circle cx="220" cy="116" r="8" id="dot-before-c" />
+      <circle cx="270" cy="116" r="8" id="dot-before-d" />
+    </g>
+    <g fill="#ffcb5d" id="dots-before-feature">
+      <circle cx="220" cy="66" r="8" id="dot-before-x" />
+      <circle cx="270" cy="66" r="8" id="dot-before-y" />
+    </g>
+    <!-- Merge commit -->
+    <g fill="#cb5dff" id="dots-merge-main">
+      <circle cx="540" cy="116" r="8" id="dot-merge-a" />
+      <circle cx="590" cy="116" r="8" id="dot-merge-b" />
+      <circle cx="640" cy="116" r="8" id="dot-merge-c" />
+      <circle cx="690" cy="116" r="8" id="dot-merge-d" />
+      <circle cx="740" cy="116" r="8" id="dot-merge-m" />
+    </g>
+    <g fill="#ffcb5d" id="dots-merge-feature">
+      <circle cx="640" cy="66" r="8" id="dot-merge-x" />
+      <circle cx="690" cy="66" r="8" id="dot-merge-y" />
+    </g>
+    <!-- Rebase, then fast-forward -->
+    <g fill="#cb5dff" id="dots-rebase-main">
+      <circle cx="120" cy="286" r="8" id="dot-rebase-a" />
+      <circle cx="170" cy="286" r="8" id="dot-rebase-b" />
+      <circle cx="220" cy="286" r="8" id="dot-rebase-c" />
+      <circle cx="270" cy="286" r="8" id="dot-rebase-d" />
+    </g>
+    <g fill="#ffcb5d" id="dots-rebase-replayed">
+      <circle cx="320" cy="286" r="8" id="dot-rebase-x" />
+      <circle cx="370" cy="286" r="8" id="dot-rebase-y" />
+    </g>
+    <!-- Squash merge -->
+    <g fill="#cb5dff" id="dots-squash-main">
+      <circle cx="540" cy="286" r="8" id="dot-squash-a" />
+      <circle cx="590" cy="286" r="8" id="dot-squash-b" />
+      <circle cx="640" cy="286" r="8" id="dot-squash-c" />
+      <circle cx="690" cy="286" r="8" id="dot-squash-d" />
+    </g>
+    <g fill="#ffcb5d" id="dots-squash-combined">
+      <circle cx="740" cy="286" r="8" id="dot-squash-s" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Merge rings"
+     id="layer-merge-rings"
+     fill="#ffffff">
+    <circle cx="740" cy="116" r="4" id="ring-merge-m" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit labels"
+     id="layer-commit-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="12px"
+     text-anchor="middle"
+     fill="#172b4d">
+    <!-- Before -->
+    <text x="120" y="140" id="label-before-a">a</text>
+    <text x="170" y="140" id="label-before-b">b</text>
+    <text x="220" y="140" id="label-before-c">c</text>
+    <text x="270" y="140" id="label-before-d">d</text>
+    <text x="220" y="50" id="label-before-x">x</text>
+    <text x="270" y="50" id="label-before-y">y</text>
+    <!-- Merge commit -->
+    <text x="540" y="140" id="label-merge-a">a</text>
+    <text x="590" y="140" id="label-merge-b">b</text>
+    <text x="640" y="140" id="label-merge-c">c</text>
+    <text x="690" y="140" id="label-merge-d">d</text>
+    <text x="740" y="140" id="label-merge-m">M</text>
+    <text x="640" y="50" id="label-merge-x">x</text>
+    <text x="690" y="50" id="label-merge-y">y</text>
+    <!-- Rebase, then fast-forward -->
+    <text x="120" y="310" id="label-rebase-a">a</text>
+    <text x="170" y="310" id="label-rebase-b">b</text>
+    <text x="220" y="310" id="label-rebase-c">c</text>
+    <text x="270" y="310" id="label-rebase-d">d</text>
+    <text x="320" y="310" id="label-rebase-x">x'</text>
+    <text x="370" y="310" id="label-rebase-y">y'</text>
+    <!-- Squash merge -->
+    <text x="540" y="310" id="label-squash-a">a</text>
+    <text x="590" y="310" id="label-squash-b">b</text>
+    <text x="640" y="310" id="label-squash-c">c</text>
+    <text x="690" y="310" id="label-squash-d">d</text>
+    <text x="740" y="310" id="label-squash-s">S</text>
+  </g>
+</svg>

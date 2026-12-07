@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  From tag to citable DOI.
+  Source: tag-to-doi.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: the five main boxes are 84 px high with a 36 px gap; text lines are 20 px apart.
+-->
+<svg
+   width="1068"
+   height="212"
+   viewBox="0 0 1068 212"
+   version="1.1"
+   id="tag-to-doi"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#172b4d"
+         id="arrow-head" />
+    </marker>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Boxes"
+     id="layer-boxes"
+     fill="#ffffff"
+     stroke="#172b4d"
+     stroke-width="1.5">
+    <rect x="12" y="12" width="200" height="84" id="box-tag" />
+    <rect x="248" y="12" width="190" height="84" id="box-release" />
+    <rect x="474" y="12" width="210" height="84" id="box-archive" />
+    <rect x="720" y="12" width="180" height="84" id="box-doi" />
+    <rect x="936" y="12" width="120" height="84" id="box-paper" />
+    <rect x="218" y="140" width="250" height="60" id="box-citation" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Arrows"
+     id="layer-arrows"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrow)">
+    <path d="M 212,54 H 248" id="arrow-tag-to-release" />
+    <path d="M 438,54 H 474" id="arrow-release-to-archive" />
+    <path d="M 684,54 H 720" id="arrow-archive-to-doi" />
+    <path d="M 900,54 H 936" id="arrow-doi-to-paper" />
+    <path d="M 343,140 V 96" id="arrow-citation-to-release" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Labels"
+     id="layer-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d">
+    <text x="112" y="39" id="label-tag"><tspan x="112" dy="0" id="label-tag-1">git tag -a v1.0.0</tspan><tspan x="112" dy="20" id="label-tag-2">git push origin</tspan><tspan x="112" dy="20" id="label-tag-3">v1.0.0</tspan></text>
+    <text x="343" y="49" id="label-release"><tspan x="343" dy="0" id="label-release-1">release on</tspan><tspan x="343" dy="20" id="label-release-2">hosting platform</tspan></text>
+    <text x="579" y="39" id="label-archive"><tspan x="579" dy="0" id="label-archive-1">archive</tspan><tspan x="579" dy="20" id="label-archive-2">(e.g. Zenodo,</tspan><tspan x="579" dy="20" id="label-archive-3">Software Heritage)</tspan></text>
+    <text x="810" y="49" id="label-doi"><tspan x="810" dy="0" id="label-doi-1">DOI</tspan><tspan x="810" dy="20" id="label-doi-2">10.5281/zenodo...</tspan></text>
+    <text x="996" y="49" id="label-paper"><tspan x="996" dy="0" id="label-paper-1">cited in</tspan><tspan x="996" dy="20" id="label-paper-2">paper</tspan></text>
+    <text x="343" y="165" id="label-citation"><tspan x="343" dy="0" id="label-citation-1">CITATION.cff supplies</tspan><tspan x="343" dy="20" id="label-citation-2">authors, title, version</tspan></text>
+  </g>
+</svg>

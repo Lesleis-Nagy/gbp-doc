@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1228"
+   height="240"
+   viewBox="4 4 1228 240"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="working-tree-staging-area-and-history-prod.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.257329"
+     inkscape:cx="567.92785"
+     inkscape:cy="104.76984"
+     inkscape:window-width="3200"
+     inkscape:window-height="1711"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+  <defs
+     id="defs1">
+    <marker
+       id="arrowhead"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerWidth="10.5"
+       markerHeight="14"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         fill="#172b4d"
+         id="path1" />
+    </marker>
+    <marker
+       id="arrowhead-2"
+       viewBox="0 0 11.5 14"
+       refX="11.5"
+       refY="7"
+       markerWidth="10.5"
+       markerHeight="14"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 11.5,7 0,14 Z"
+         fill="#172b4d"
+         id="path1-7" />
+    </marker>
+  </defs>
+  <!-- WORKING TREE -->
+  <g
+     id="working-tree">
+    <rect
+       x="12"
+       y="47.73"
+       width="252"
+       height="97.800003"
+       fill="#ffffff"
+       stroke="#172b4d"
+       stroke-width="1.5"
+       id="rect1" />
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text3"
+       y="-4.9100075"
+       x="0.48001099"><tspan
+         x="138.48001"
+         y="70.819992"
+         id="tspan1">WORKING TREE</tspan></text>
+  </g>
+  <!-- STAGING AREA -->
+  <g
+     id="staging-area">
+    <rect
+       x="540.03003"
+       y="12"
+       width="252"
+       height="115.4"
+       fill="#ffffff"
+       stroke="#172b4d"
+       stroke-width="1.5"
+       id="rect3" />
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text7"
+       style="white-space:pre;inline-size:171.35;display:inline"
+       transform="translate(665.45404,-4.910004)"
+       xml:space="preserve"><tspan
+         x="0"
+         y="40"
+         id="tspan5">STAGING AREA
+</tspan><tspan
+         x="0"
+         y="60"
+         id="tspan6">(index)
+</tspan></text>
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text7-4"
+       style="white-space:pre;inline-size:261.722;display:inline"
+       transform="translate(665.32603,75.400002)"
+       xml:space="preserve"><tspan
+         x="0"
+         y="40"
+         id="tspan9"><tspan
+           style="fill:#19b446"
+           id="tspan7">changes for next commit
+</tspan></tspan></text>
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text7-4-5"
+       style="white-space:pre;inline-size:261.722;display:inline"
+       transform="translate(137.56001,94.49546)"
+       xml:space="preserve"><tspan
+         x="0"
+         y="40"
+         id="tspan11"><tspan
+           style="fill:#19b446"
+           id="tspan10">files you edit
+</tspan></tspan></text>
+  </g>
+  <!-- HISTORY -->
+  <g
+     id="history">
+    <rect
+       x="972.04999"
+       y="71.849998"
+       width="252"
+       height="115.4"
+       fill="#ffffff"
+       stroke="#172b4d"
+       stroke-width="1.5"
+       id="rect7" />
+    <text
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#172b4d"
+       id="text11"
+       style="white-space:pre;inline-size:121.248;display:inline"
+       transform="translate(1098.05,-2.910004)"
+       xml:space="preserve"><tspan
+         x="0"
+         y="99.849998"
+         id="tspan13">HISTORY
+</tspan><tspan
+         x="0"
+         y="119.85"
+         id="tspan14"></tspan></text>
+  </g>
+  <!-- git add: working tree to staging area -->
+  <path
+     id="add-arrow"
+     d="m 264,77.18 h 12.93 q 7.07,0 7.07,-7.08 v -9.23 q 0,-7.07 7.07,-7.07 h 244.96"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <text
+     id="add-label"
+     x="404.23499"
+     y="48.528721"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3333px">$ git add &lt;file&gt;</text>
+  <!-- git commit: staging area to history -->
+  <path
+     id="commit-arrow"
+     d="m 792.03,69.7 h 152.95 q 7.07,0 7.07,7.07 v 29.81 q 0,7.07 7.07,7.07 h 8.93"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <text
+     id="commit-label"
+     x="869.58051"
+     y="64.550026"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3333px">$ git commit</text>
+  <!-- git restore with the staged option: history to staging area (the committed version replaces the staged one) -->
+  <path
+     id="unstage-arrow"
+     d="M 972.05,131.5 H 889.07 q -7.07,0 -7.07,-7.07 v -15.96 q 0,-7.07 -7.07,-7.07 H 796.03"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <text
+     id="unstage-label"
+     x="820"
+     y="152"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3333px">$ git restore --staged &lt;file&gt;</text>
+  <!-- git restore: staging area to working tree (the staged version replaces your edits) -->
+  <path
+     id="discard-arrow"
+     d="M 540.03,85.6 H 289.51 q -5.51,0 -5.51,5.51 0,5.52 -5.51,5.52 H 268"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)" />
+  <text
+     id="discard-label"
+     x="414.86703"
+     y="106.80872"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     style="font-size:13.3333px;white-space:pre;inline-size:406.266;display:inline"
+     transform="translate(1.0103179,-26.358696)"
+     xml:space="preserve"><tspan
+       x="414.86703"
+       y="106.80872"
+       id="tspan15">$ git restore &lt;file&gt;</tspan></text>
+  <!-- git restore with source=HEAD: history to working tree -->
+  <path
+     id="restore-arrow"
+     d="m 972.05,145.45 h -12.93 c -4.71333,0 -7.07,2.35667 -7.07,7.07 v 29.81 c 0,4.71333 -2.35667,7.07 -7.07,7.07 H 291.07 c -4.71333,0 -7.07,-2.35667 -7.07,-7.07 v -59.18 c 0,-4.71333 1.40885,-12.38602 -8.84201,-12.38602 h -8.93"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrowhead)"
+     sodipodi:nodetypes="cssssssssc" />
+  <text
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d"
+     id="text7-4-5-1"
+     style="white-space:pre;inline-size:261.722;display:inline"
+     transform="translate(1097.37,135.12003)"
+     xml:space="preserve"><tspan
+       x="0"
+       y="40"
+       id="tspan17"><tspan
+         style="fill:#19b446"
+         id="tspan16">saved snapshots
+</tspan></tspan></text>
+  <!-- White backing keeps the return arrow clear of its label -->
+  <text
+     id="restore-label"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#333333"
+     x="0.20505849"
+     y="27.728945"
+     style="font-size:13.3333px;white-space:pre;inline-size:341.261;display:inline"
+     transform="translate(616.54726,176.02101)"
+     xml:space="preserve"><tspan
+       x="0.20505849"
+       y="27.728945"
+       id="tspan18">$ git restore --source=HEAD &lt;file&gt;</tspan></text>
+</svg>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  A colleague's change via pull request.
+  Source: pull-merge-request.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: three columns centred at x = 180 (colleague), 520 (hosting platform) and 800 (main).
+  Single-line boxes are 44 px high; rows are 70 px apart.
+-->
+<svg
+   width="900"
+   height="580"
+   viewBox="0 0 900 580"
+   version="1.1"
+   id="pull-merge-request"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#172b4d"
+         id="arrow-head" />
+    </marker>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Column headings"
+     id="layer-headings"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#172b4d">
+    <text x="180" y="30" id="heading-colleague">colleague</text>
+    <text x="520" y="30" id="heading-platform">hosting platform</text>
+    <text x="800" y="30" id="heading-main">main</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Heading rules"
+     id="layer-rules"
+     stroke="#c4c4c4"
+     stroke-width="1">
+    <line x1="35" y1="40" x2="325" y2="40" id="rule-colleague" />
+    <line x1="390" y1="40" x2="650" y2="40" id="rule-platform" />
+    <line x1="720" y1="40" x2="880" y2="40" id="rule-main" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Boxes"
+     id="layer-boxes"
+     fill="#ffffff"
+     stroke="#172b4d"
+     stroke-width="1.5">
+    <rect x="35" y="60" width="290" height="44" id="box-switch" />
+    <rect x="35" y="130" width="290" height="44" id="box-edit" />
+    <rect x="35" y="200" width="290" height="44" id="box-push" />
+    <rect x="390" y="200" width="260" height="44" id="box-open-request" />
+    <rect x="390" y="270" width="260" height="64" id="box-checks-review" />
+    <rect x="390" y="364" width="260" height="44" rx="22" ry="22" id="box-decision" />
+    <rect x="390" y="444" width="260" height="44" id="box-merge" />
+    <rect x="390" y="514" width="260" height="44" id="box-delete-branch" />
+    <rect x="720" y="444" width="160" height="44" id="box-main-updated" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Arrows"
+     id="layer-arrows"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrow)">
+    <path d="M 180,104 V 130" id="arrow-switch-to-edit" />
+    <path d="M 180,174 V 200" id="arrow-edit-to-push" />
+    <path d="M 325,222 H 390" id="arrow-push-to-request" />
+    <path d="M 520,244 V 270" id="arrow-request-to-checks" />
+    <path d="M 520,334 V 364" id="arrow-checks-to-decision" />
+    <path d="M 390,386 H 18 V 152 H 35" id="arrow-yes-back-to-edit" />
+    <path d="M 520,408 V 444" id="arrow-no-to-merge" />
+    <path d="M 650,466 H 720" id="arrow-merge-to-main" />
+    <path d="M 520,488 V 514" id="arrow-merge-to-delete" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Box labels"
+     id="layer-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d">
+    <text x="180" y="87" id="label-switch">git switch -c fix-ambient</text>
+    <text x="180" y="157" id="label-edit">edit model.py, commit</text>
+    <text x="180" y="227" id="label-push">git push origin fix-ambient</text>
+    <text x="520" y="227" id="label-open-request">open pull request</text>
+    <text x="520" y="297" id="label-checks-review"><tspan x="520" dy="0" id="label-checks-review-1">automated checks</tspan><tspan x="520" dy="20" id="label-checks-review-2">and review</tspan></text>
+    <text x="520" y="391" id="label-decision">changes requested?</text>
+    <text x="520" y="471" id="label-merge">merge</text>
+    <text x="520" y="541" id="label-delete-branch">delete branch</text>
+    <text x="800" y="471" id="label-main-updated">main updated</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Arrow labels"
+     id="layer-arrow-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="13.3333px"
+     fill="#172b4d">
+    <text x="345" y="378" id="label-yes">yes</text>
+    <text x="530" y="431" id="label-no">no</text>
+  </g>
+</svg>

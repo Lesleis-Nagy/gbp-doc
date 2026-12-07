@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  From a tagged commit to a figure in a paper.
+  Source: code-to-results.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: the four main boxes are 104 px high with a 44 px gap; text lines are 20 px apart.
+-->
+<svg
+   width="926"
+   height="232"
+   viewBox="0 0 926 232"
+   version="1.1"
+   id="code-to-results"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#172b4d"
+         id="arrow-head" />
+    </marker>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Boxes"
+     id="layer-boxes"
+     fill="#ffffff"
+     stroke="#172b4d"
+     stroke-width="1.5">
+    <rect x="12" y="12" width="150" height="104" id="box-commit" />
+    <rect x="206" y="12" width="210" height="104" id="box-run" />
+    <rect x="460" y="12" width="230" height="104" id="box-results" />
+    <rect x="734" y="12" width="180" height="104" id="box-paper" />
+    <rect x="211" y="160" width="200" height="60" id="box-environment" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Arrows"
+     id="layer-arrows"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#arrow)">
+    <path d="M 162,64 H 206" id="arrow-commit-to-run" />
+    <path d="M 416,64 H 460" id="arrow-run-to-results" />
+    <path d="M 690,64 H 734" id="arrow-results-to-paper" />
+    <path d="M 311,160 V 116" id="arrow-environment-to-run" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Labels"
+     id="layer-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d">
+    <text x="87" y="49" id="label-commit"><tspan x="87" dy="0" id="label-commit-1">commit</tspan><tspan x="87" dy="20" id="label-commit-2">058e9b9</tspan><tspan x="87" dy="20" id="label-commit-3">tag v1.0.0</tspan></text>
+    <text x="311" y="59" id="label-run"><tspan x="311" dy="0" id="label-run-1">run</tspan><tspan x="311" dy="20" id="label-run-2">scripts/run_fit.py</tspan></text>
+    <text x="575" y="39" id="label-results"><tspan x="575" dy="0" id="label-results-1">results/fit.csv</tspan><tspan x="575" dy="20" id="label-results-2"># code_version: v1.0.0</tspan><tspan x="575" dy="20" id="label-results-3"># python: 3.12.16</tspan><tspan x="575" dy="20" id="label-results-4">k_per_second</tspan></text>
+    <text x="824" y="39" id="label-paper"><tspan x="824" dy="0" id="label-paper-1">paper</tspan><tspan x="824" dy="20" id="label-paper-2">Figure</tspan><tspan x="824" dy="20" id="label-paper-3">coolfit v1.0.0,</tspan><tspan x="824" dy="20" id="label-paper-4">DOI: ...</tspan></text>
+    <text x="311" y="185" id="label-environment"><tspan x="311" dy="0" id="label-environment-1">environment file</tspan><tspan x="311" dy="20" id="label-environment-2">(Python versions)</tspan></text>
+  </g>
+</svg>

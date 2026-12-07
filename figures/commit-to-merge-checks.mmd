@@ -1,0 +1,26 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 160
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart LR
+    C["commit"] --> H["local hooks<br/>(pre-commit)<br/>format, secrets,<br/>nbstripout"]
+    H --> P["push"]
+    P --> CI["CI checks<br/>pytest on<br/>Windows, macOS,<br/>Linux"]
+    CI --> R["review"]
+    R --> M["merge<br/>into main"]
+
+    CI -->|fail| F["fix and push again"]
+    R -->|changes requested| F
+    F --> C
+
+    classDef box fill:#ffffff,stroke:#172b4d,stroke-width:1.5px,color:#172b4d;
+    class C,H,P,CI,R,M,F box;
+
+    linkStyle default stroke:#172b4d,stroke-width:1.5px;

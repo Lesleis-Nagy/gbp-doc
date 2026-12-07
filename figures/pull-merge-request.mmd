@@ -1,0 +1,36 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 220
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart TD
+    subgraph colleague
+        C1["git switch -c fix-ambient"] --> C2["edit model.py, commit"]
+        C2 --> C3["git push origin fix-ambient"]
+    end
+
+    subgraph platform["hosting platform"]
+        P1["open pull request"] --> P2["automated checks<br/>and review"]
+        P2 --> P3{"changes requested?"}
+        P3 -->|no| P4["merge"]
+        P4 --> P5["delete branch"]
+    end
+
+    subgraph main
+        M1["main updated"]
+    end
+
+    C3 --> P1
+    P3 -->|yes| C2
+    P4 --> M1
+
+    classDef box fill:#ffffff,stroke:#172b4d,stroke-width:1.5px,color:#172b4d;
+    class C1,C2,C3,P1,P2,P3,P4,P5,M1 box;
+
+    linkStyle default stroke:#172b4d,stroke-width:1.5px;

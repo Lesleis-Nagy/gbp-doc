@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Commits as snapshots (Figure 4).
+  Source: commits-as-snapshots.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: boxes are 292 x 84 with a 40 px gap; text lines are 20 px apart.
+-->
+<svg
+   width="980"
+   height="168"
+   viewBox="0 0 980 168"
+   version="1.1"
+   id="commits-as-snapshots"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs">
+    <marker
+       id="commit-arrow"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="8"
+       markerHeight="8"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#172b4d"
+         id="commit-arrow-head" />
+    </marker>
+    <marker
+       id="pointer-arrow"
+       viewBox="0 0 10 10"
+       refX="10"
+       refY="5"
+       markerWidth="9"
+       markerHeight="9"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M 0,0 10,5 0,10"
+         fill="none"
+         stroke="#ff0000"
+         stroke-width="1.5"
+         id="pointer-arrow-head" />
+    </marker>
+  </defs>
+  <!-- Commit boxes, oldest on the left -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit boxes"
+     id="layer-boxes"
+     fill="#ffffff"
+     stroke="#172b4d"
+     stroke-width="1.5">
+    <rect
+       x="12"
+       y="12"
+       width="292"
+       height="84"
+       id="box-aaed4bd" />
+    <rect
+       x="344"
+       y="12"
+       width="292"
+       height="84"
+       id="box-ee99785" />
+    <rect
+       x="676"
+       y="12"
+       width="292"
+       height="84"
+       id="box-02a1eb4" />
+  </g>
+  <!-- Arrows point from a commit to its parent (towards older commits) -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Parent arrows"
+     id="layer-arrows"
+     fill="none"
+     stroke="#172b4d"
+     stroke-width="1.5"
+     marker-end="url(#commit-arrow)">
+    <path
+       d="M 344,54 H 304"
+       id="arrow-ee99785-to-aaed4bd" />
+    <path
+       d="M 676,54 H 636"
+       id="arrow-02a1eb4-to-ee99785" />
+  </g>
+  <!-- Commit labels: ID on the first line, message on the next two -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit labels"
+     id="layer-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px"
+     text-anchor="middle"
+     fill="#172b4d">
+    <text
+       x="158"
+       y="39"
+       id="label-aaed4bd"><tspan
+         x="158"
+         dy="0"
+         id="label-aaed4bd-id">aaed4bd</tspan><tspan
+         x="158"
+         dy="20"
+         id="label-aaed4bd-line1">Add cooling model,</tspan><tspan
+         x="158"
+         dy="20"
+         id="label-aaed4bd-line2">fit and tests</tspan></text>
+    <text
+       x="490"
+       y="39"
+       id="label-ee99785"><tspan
+         x="490"
+         dy="0"
+         id="label-ee99785-id">ee99785</tspan><tspan
+         x="490"
+         dy="20"
+         id="label-ee99785-line1">Fix unit conversion</tspan><tspan
+         x="490"
+         dy="20"
+         id="label-ee99785-line2">in fit script</tspan></text>
+    <text
+       x="822"
+       y="39"
+       id="label-02a1eb4"><tspan
+         x="822"
+         dy="0"
+         id="label-02a1eb4-id">02a1eb4</tspan><tspan
+         x="822"
+         dy="20"
+         id="label-02a1eb4-line1">Ignore results, caches</tspan><tspan
+         x="822"
+         dy="20"
+         id="label-02a1eb4-line2">and the virtual environment</tspan></text>
+  </g>
+  <!-- Pointer to the newest commit -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Branch pointer"
+     id="layer-pointer">
+    <path
+       d="M 822,140 V 104"
+       fill="none"
+       stroke="#ff0000"
+       stroke-width="1.5"
+       marker-end="url(#pointer-arrow)"
+       id="pointer-line" />
+    <text
+       x="822"
+       y="158"
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="16px"
+       text-anchor="middle"
+       fill="#ff0000"
+       id="pointer-label">main</text>
+  </g>
+</svg>

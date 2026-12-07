@@ -1,0 +1,60 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 220
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart LR
+    root["coolfit/"]
+
+    root --> readme["README.md"]
+    root --> license["LICENSE"]
+    root --> citation["CITATION.cff"]
+    root --> pyproject["pyproject.toml"]
+    root --> gitignore[".gitignore"]
+    root --> gitattributes[".gitattributes"]
+
+    root --> src["src/"]
+    src --> package["coolfit/"]
+    package --> init["__init__.py"]
+    package --> model["model.py"]
+    package --> fit["fit.py"]
+
+    root --> tests["tests/"]
+    tests --> test_model["test_model.py"]
+
+    root --> scripts["scripts/"]
+    scripts --> run_fit["run_fit.py"]
+
+    root --> notebooks["notebooks/"]
+    notebooks --> explore["explore.ipynb"]
+
+    root --> data["data/"]
+    data --> data_readme["README.md"]
+    data --> sample["sample.csv"]
+
+    root --> results["results/"]
+
+    root --> history["project history:<br/>aaed4bd  Add cooling model…<br/>ee99785  Fix unit conversion…<br/>02a1eb4  Ignore results…<br/>73c9fa1  Use weighted least…<br/>040ab27  Merge branch…<br/>058e9b9  Record code version…"]
+    history --> tag["tag: v1.0.0"]
+
+    classDef default fill:#f5f5f5,stroke:#d0d0d0,color:#999999
+    classDef focus fill:#e8f0fe,stroke:#5275a3,stroke-width:2px,color:#172b4d
+    classDef activeFile fill:#ffffff,stroke:#64748b,color:#172b4d
+    classDef historyNode fill:#ffffff,stroke:#64748b,color:#172b4d
+    classDef tagNode fill:#eaf7ea,stroke:#5a945a,color:#237023
+
+    linkStyle 6,7 stroke:#5275a3,stroke-width:2px
+    linkStyle 8,9,10 stroke:#172b4d,stroke-width:1.5px
+
+    class root,src,package focus
+    class init,model,fit activeFile
+    class history historyNode
+    class tag tagNode
+
+    linkStyle 6,7 stroke:#5275a3,stroke-width:2px

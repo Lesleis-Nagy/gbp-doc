@@ -1,0 +1,54 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    minNodeWidth: 220
+    wrappingWidth: 600
+  themeVariables:
+    fontFamily: 'JetBrains Mono, monospace'
+    lineColor: '#c4c4c4'
+---
+flowchart LR
+    root["coolfit/"]
+
+    root --> readme["README.md"]
+    root --> license["LICENSE"]
+    root --> citation["CITATION.cff"]
+    root --> pyproject["pyproject.toml"]
+
+    root --> src["src/"]
+    src --> package["coolfit/"]
+    package --> init["__init__.py"]
+    package --> model["model.py"]
+    package --> fit["fit.py"]
+    package --> fit_v2["fit_v2.py"]
+    package --> fit_fixed["fit_v2_fixed.py"]
+    package --> fit_final["fit_final.py"]
+    package --> fit_final_v3["fit_final_v3.py"]
+    package --> fit_really_final["fit_final_v3_REALLY_final.py"]
+
+    root --> tests["tests/"]
+    tests --> test_model["test_model.py"]
+
+    root --> scripts["scripts/"]
+    scripts --> run_fit["run_fit.py"]
+
+    root --> notebooks["notebooks/"]
+    notebooks --> explore["explore.ipynb"]
+
+    root --> data["data/"]
+    data --> data_readme["README.md"]
+    data --> sample["sample.csv"]
+
+    root --> results["results/"]
+
+    classDef default fill:#f5f5f5,stroke:#d0d0d0,color:#999999
+    classDef focus fill:#e8f0fe,stroke:#5275a3,stroke-width:2px,color:#172b4d
+    classDef activeFile fill:#ffffff,stroke:#64748b,color:#172b4d
+
+    class root,src,package focus
+    class init,model,fit,fit_v2,fit_fixed,fit_final,fit_final_v3,fit_really_final activeFile
+
+    linkStyle 4,5 stroke:#5275a3,stroke-width:2px
+    linkStyle 6,7,8,9,10,11,12,13 stroke:#172b4d,stroke-width:1.5px

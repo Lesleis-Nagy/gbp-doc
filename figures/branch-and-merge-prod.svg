@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  A branch that splits off main and merges back (Figure 6).
+  Source: branch-and-merge.mmd, redrawn by hand for editing in Inkscape:
+  plain shapes, absolute coordinates, no stylesheet, no transforms, one layer per kind of object.
+  Layout: main is at y = 130 and try-weighted-fit at y = 40; commits are 70 px apart,
+  at x = 230, 300, 370 (main), 440 (branch) and 510 (merge).
+  Colours: main #cb5dff, try-weighted-fit #ffcb5d.
+-->
+<svg
+   width="632"
+   height="198"
+   viewBox="0 0 632 198"
+   version="1.1"
+   id="branch-and-merge"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs" />
+  <!-- Dashed guide lines, one per branch -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Guide lines"
+     id="layer-guides"
+     stroke="#c4c4c4"
+     stroke-width="1"
+     stroke-dasharray="2, 2">
+    <line
+       x1="220"
+       y1="40"
+       x2="540"
+       y2="40"
+       id="guide-try-weighted-fit" />
+    <line
+       x1="220"
+       y1="130"
+       x2="540"
+       y2="130"
+       id="guide-main" />
+  </g>
+  <!-- Branch name labels -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Branch labels"
+     id="layer-branch-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="16px">
+    <rect
+       x="12"
+       y="27.5"
+       width="172"
+       height="25"
+       rx="4"
+       ry="4"
+       fill="#ffcb5d"
+       id="branch-label-try-weighted-fit-box" />
+    <text
+       x="21"
+       y="45.5"
+       fill="#333333"
+       id="branch-label-try-weighted-fit-text">try-weighted-fit</text>
+    <rect
+       x="128"
+       y="117.5"
+       width="56"
+       height="25"
+       rx="4"
+       ry="4"
+       fill="#cb5dff"
+       id="branch-label-main-box" />
+    <text
+       x="137"
+       y="135.5"
+       fill="#333333"
+       id="branch-label-main-text">main</text>
+  </g>
+  <!-- Branch lines. The branch line is drawn after main so that it sits on top. -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Branch lines"
+     id="layer-lines"
+     fill="none"
+     stroke-width="8"
+     stroke-linecap="round">
+    <path
+       d="M 230,130 H 510"
+       stroke="#cb5dff"
+       id="line-main" />
+    <path
+       d="M 370,130 V 60 a 20,20 0 0 1 20,-20 H 490 a 20,20 0 0 1 20,20 V 130"
+       stroke="#ffcb5d"
+       id="line-try-weighted-fit" />
+  </g>
+  <!-- Commit dots -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit dots"
+     id="layer-commits">
+    <circle
+       cx="230"
+       cy="130"
+       r="10"
+       fill="#cb5dff"
+       id="commit-aaed4bd" />
+    <circle
+       cx="300"
+       cy="130"
+       r="10"
+       fill="#cb5dff"
+       id="commit-ee99785" />
+    <circle
+       cx="370"
+       cy="130"
+       r="10"
+       fill="#cb5dff"
+       id="commit-02a1eb4" />
+    <circle
+       cx="440"
+       cy="40"
+       r="10"
+       fill="#ffcb5d"
+       id="commit-73c9fa1" />
+    <circle
+       cx="510"
+       cy="130"
+       r="10"
+       fill="#cb5dff"
+       id="commit-040ab27-merge-outer" />
+    <circle
+       cx="510"
+       cy="130"
+       r="6"
+       fill="#fff4dd"
+       id="commit-040ab27-merge-inner" />
+  </g>
+  <!-- Commit IDs, each centred under its dot -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Commit labels"
+     id="layer-commit-labels"
+     font-family="'JetBrains Mono', Consolas, monospace"
+     font-size="10px"
+     text-anchor="middle"
+     fill="#0b2200">
+    <text
+       x="230"
+       y="155"
+       id="label-aaed4bd">aaed4bd</text>
+    <text
+       x="300"
+       y="155"
+       id="label-ee99785">ee99785</text>
+    <text
+       x="370"
+       y="155"
+       id="label-02a1eb4">02a1eb4</text>
+    <text
+       x="440"
+       y="65"
+       id="label-73c9fa1">73c9fa1</text>
+    <text
+       x="510"
+       y="155"
+       id="label-040ab27">040ab27</text>
+  </g>
+  <!-- Tag showing the command that made the merge commit -->
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Merge command tag"
+     id="layer-merge-tag">
+    <path
+       d="M 400,178 v -4 l 8,-6.5 h 212 v 17 h -212 Z"
+       fill="#fff4dd"
+       stroke="#eed8ab"
+       stroke-width="1"
+       id="merge-tag-shape" />
+    <circle
+       cx="404"
+       cy="176"
+       r="1.5"
+       fill="#333333"
+       id="merge-tag-hole" />
+    <text
+       x="412"
+       y="179.5"
+       font-family="'JetBrains Mono', Consolas, monospace"
+       font-size="10px"
+       fill="#333333"
+       id="merge-tag-text">git merge --no-ff try-weighted-fit</text>
+  </g>
+</svg>
