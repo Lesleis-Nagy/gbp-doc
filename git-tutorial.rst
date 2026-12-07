@@ -21,9 +21,10 @@ Before you start
 You need Git installed and configured. Carry out the two steps in :ref:`setting-up-git` of the
 guide (Installing Git and First-time setup), then return here.
 
-You also need a text editor for code, such as VS Code, since the tutorial asks you to change
-two files and create one. Notepad and TextEdit aren't suitable: they can add a ``.txt``
-extension or rich-text formatting without telling you.
+You also need a text editor for code, such as VS Code, since the tutorial asks
+you to change two files and create one. If you're on Windows, Notepad and
+TextEdit aren't suitable since they can add a ``.txt`` extension or rich-text
+formatting without telling you.
 
 The ``coolfit`` example also needs Python 3, which you can get from
 `python.org/downloads <https://www.python.org/downloads/>`__. On Windows this installs the
@@ -60,12 +61,8 @@ files such as ``.gitignore`` are created at the point where they're introduced.
    "Extract All" may create a ``coolfit`` folder inside another ``coolfit`` folder. Use the
    inner one, which contains ``README.md``.
 
-   We suggest that you keep repositories on a local drive: Git can misbehave on network (Samba)
+   You should try to keep repositories on a local drive: Git can misbehave on network (Samba)
    shares and leave ``.git/index.lock`` behind.
-
-   .. todo::
-
-      Source for the network-share advice. It was previously cited from the Git Cola manual.
 
 .. todo::
 
@@ -345,7 +342,7 @@ Git reports the change, and ``git restore`` removes it:
 Branches
 --------
 
-A branch is a named line of work. In ``coolfit`` we use a branch to try a weighted
+A branch is a named line of work. In ``coolfit`` we can use a branch to try a weighted
 least-squares fit, so that ``main`` keeps working whilst we experiment. First create the branch
 and switch to it:
 
@@ -427,7 +424,7 @@ Git must then be able to sign in to that account on your behalf. On Windows we s
 with `Git Credential Manager <https://github.com/git-ecosystem/git-credential-manager>`__
 (GCM), which is installed with Git for Windows.
 GCM is a credential helper, that is, a program that signs you in and stores the result
-securely, so that Git doesn't ask for it on every push. We suggest it because you sign in
+securely, so that Git doesn't ask for it on every push. This is useful because you sign in
 through your web browser, as you would on the GitHub website, and there are no keys or
 tokens to create by hand. On macOS and Linux we suggest an SSH key, which is described in the
 box below.
@@ -482,7 +479,7 @@ Publishing ``coolfit``
 To publish ``coolfit``, we create an empty repository on GitHub, add it as the remote
 ``origin`` and push ``main``:
 
-#. On GitHub, create a new repository called ``coolfit``. Create it without a README, licence
+#. On GitHub, create a new repository called ``coolfit``. Create it **without** a README, licence
    or ``.gitignore``: if GitHub adds files of its own, the remote has commits that your
    repository doesn't, and the first push is rejected. The repository can be public or
    private; choose private if you're unsure, since you can change it later.
