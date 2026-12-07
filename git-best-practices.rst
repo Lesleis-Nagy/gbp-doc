@@ -674,10 +674,6 @@ The first line lets Git recognise text files and store them with LF line endings
 three fix the line endings that those kinds of file have in your working tree, whatever the
 operating system, and the last tells Git to leave PNG images untouched.
 
-.. todo::
-
-   Check the ``eol`` choices against the editors used by Windows users.
-
 .. admonition:: Advice
 
    Consider adding ``CHANGELOG.md`` and ``CONTRIBUTING.md``, and recording per-file licence
@@ -774,7 +770,7 @@ Data
 ^^^^
 
 Keep raw data unchanged and backed up, and record the processing steps in code
-(`Wilson et al. (2017) <https://doi.org/10.1371/journal.pcbi.1005510>`__). Plain Git handles
+(`Wilson et al., 2017) <https://doi.org/10.1371/journal.pcbi.1005510>`__). Plain Git handles
 large files poorly, so a dedicated tool is needed
 (`The Turing Way: Version Control for Data <https://book.the-turing-way.org/reproducible-research/vcs/vcs-data/>`__).
 In ``coolfit`` we track ``data/sample.csv`` and describe the location of the full dataset in
