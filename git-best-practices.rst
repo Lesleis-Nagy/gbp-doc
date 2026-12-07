@@ -883,7 +883,7 @@ Three further habits make the record complete:
 
 - **Commit before a run that you intend to keep.** If the code has uncommitted edits, the
   result can't be recreated from the history. The ``--dirty`` option marks such a result by
-  adding ``-dirty`` to the description, and ``run_fit.py`` prints a warning when it sees it.
+  adding ``-dirty`` to the description.
 - **Record the environment.** The same code can give different numbers with different package
   versions. List the installed packages in a file (``python -m pip freeze > requirements.txt``,
   or a lock file) and commit it.
