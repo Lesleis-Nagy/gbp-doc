@@ -1329,12 +1329,6 @@ If you followed this guide, ``init.defaultBranch`` is already set (see
 :ref:`first-time-setup`). We suggest that you check platform support before creating SHA-256
 repositories.
 
-Out of scope: HPC and shared file systems
-=========================================
-
-Git on high-performance computing (HPC) clusters and shared file systems will be covered in a
-separate guide.
-
 Appendices
 ==========
 
